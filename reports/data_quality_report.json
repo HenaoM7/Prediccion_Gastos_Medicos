@@ -1,0 +1,42 @@
+{
+  "row_count": 1338,
+  "column_count": 8,
+  "data_quality_score": 0.8999,
+  "dimension_scores": {
+    "completeness": 1.0,
+    "uniqueness": 0.9993,
+    "validity": 1.0,
+    "consistency": 0.6001
+  },
+  "completeness": {
+    "missing_cells": 0,
+    "missing_by_column": {},
+    "completeness_score": 1.0
+  },
+  "uniqueness": {
+    "duplicate_rows": 1,
+    "duplicate_row_indices": [
+      581
+    ],
+    "uniqueness_score": 0.9993
+  },
+  "validity": {
+    "violations": {},
+    "validity_score": 1.0
+  },
+  "consistency": {
+    "premium_expense_ratio_distribution": {
+      "0.01": 444,
+      "0.02": 803,
+      "0.04": 91
+    },
+    "dominant_ratio": 0.02,
+    "non_conforming_rows": 535,
+    "consistency_score": 0.6001
+  },
+  "business_findings": [
+    "1 duplicate policyholder record(s) were detected. Left uncleaned, duplicate records would double-count claims cost in any aggregate reporting built on this table.",
+    "The column `discount_eligibility` is misleadingly named: profiling shows it separates the population into a low-cost group (mean expenses ~US$8.4K) and a high-cost group (mean expenses ~US$32K), consistent with smoking status rather than any discount program. Analytics built on the raw label risk being misinterpreted by business stakeholders.",
+    "The `premium` column follows at least 3 distinct expense-to-premium ratios with no documented business rule explaining the tiers. It is excluded from modeling to avoid propagating an unverified calculation into predictive output."
+  ]
+}

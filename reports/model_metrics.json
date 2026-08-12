@@ -1,0 +1,27 @@
+{
+  "train_rows": 1069,
+  "test_rows": 268,
+  "random_state": 42,
+  "models": {
+    "baseline_mean": {
+      "mae": 9861.8,
+      "rmse": 13612.43,
+      "r2": -0.0084
+    },
+    "linear_raw_features": {
+      "mae": 4177.27,
+      "rmse": 5956.63,
+      "r2": 0.8069
+    },
+    "linear_engineered_features": {
+      "mae": 2413.34,
+      "rmse": 4238.86,
+      "r2": 0.9022
+    },
+    "random_forest": {
+      "mae": 2465.53,
+      "rmse": 4322.8,
+      "r2": 0.8983
+    }
+  }
+}
